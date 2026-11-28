@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:10:04+03:00",
+ "generated_at": "2026-11-28T21:23:21+03:00",
  "matches": [
   {
    "id": "se499308",
@@ -274,8 +274,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se496602",
@@ -506,8 +510,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "1",
+    "away": "2"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se496466",
@@ -1037,6 +1045,50 @@
    "status": "scheduled"
   },
   {
+   "id": "se497367",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
+   "national": false,
+   "women": false,
+   "home": "Gaziantep Gençlik",
+   "away": "Spor Toto SK",
+   "start": "2026-12-04T16:30:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor Yildiz",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "242"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "71"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se497156",
    "sport": "football",
    "league": "Trendyol Süper Lig",
@@ -1260,34 +1312,6 @@
    "women": false,
    "home": "TFL Altekma",
    "away": "Sultanbeyli Bld.",
-   "start": "2026-12-05T16:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497367",
-   "sport": "volleyball",
-   "league": "TVF Efeler Ligi",
-   "national": false,
-   "women": false,
-   "home": "Gaziantep Gençlik",
-   "away": "Spor Toto SK",
    "start": "2026-12-05T16:00:00+03:00",
    "channels": [
     {
