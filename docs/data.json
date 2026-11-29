@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:06:16+03:00",
+ "generated_at": "2026-11-29T19:10:57+03:00",
  "matches": [
   {
    "id": "se493915",
@@ -515,8 +515,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se496464",
@@ -659,8 +663,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "1",
+    "away": "5"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se496468",
@@ -815,8 +823,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "status": "live",
+   "detail": "9'"
   },
   {
    "id": "se498165",
@@ -944,6 +956,118 @@
       {
        "name": "Web",
        "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499471",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "ASPTT Mulhouse",
+   "away": "Vakifbank",
+   "start": "2026-12-01T21:00:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499472",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Beveren",
+   "away": "UNI Opole",
+   "start": "2026-12-02T21:00:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499473",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "IG Novara",
+   "away": "Rzeszow",
+   "start": "2026-12-02T22:30:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499474",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Paris Levallois",
+   "away": "Fenerbahçe Medicana",
+   "start": "2026-12-03T22:00:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -1657,6 +1781,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se497865",
+   "sport": "volleyball",
+   "league": "TVF Sultanlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Galatasaray Daikin",
+   "away": "Kuzeyboru",
+   "start": "2026-12-06T16:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se497161",
    "sport": "football",
    "league": "Trendyol Süper Lig",
@@ -1704,34 +1856,6 @@
       {
        "name": "Web",
        "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497865",
-   "sport": "volleyball",
-   "league": "TVF Sultanlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "Galatasaray Daikin",
-   "away": "Kuzeyboru",
-   "start": "2026-12-06T16:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -1841,25 +1965,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se497869",
-   "sport": "volleyball",
-   "league": "TVF Sultanlar Ligi",
+   "id": "se497163",
+   "sport": "football",
+   "league": "Trendyol Süper Lig",
    "national": false,
-   "women": true,
-   "home": "THY",
-   "away": "Zeren Spor",
+   "women": false,
+   "home": "Trabzonspor",
+   "away": "Çorum FK",
    "start": "2026-12-06T19:00:00+03:00",
    "channels": [
     {
-     "name": "TVF Voleybol TV Youtube",
+     "name": "Bein Sports 1",
      "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "77"
+      },
       {
        "name": "Web",
        "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -1913,25 +2037,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se497163",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
+   "id": "se497869",
+   "sport": "volleyball",
+   "league": "TVF Sultanlar Ligi",
    "national": false,
-   "women": false,
-   "home": "Trabzonspor",
-   "away": "Çorum FK",
+   "women": true,
+   "home": "THY",
+   "away": "Zeren Spor",
    "start": "2026-12-06T19:00:00+03:00",
    "channels": [
     {
-     "name": "Bein Sports 1",
+     "name": "TVF Voleybol TV Youtube",
      "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
       {
        "name": "Web",
        "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
