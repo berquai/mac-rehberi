@@ -1,50 +1,6 @@
 {
- "generated_at": "2026-12-02T05:02:18+03:00",
+ "generated_at": "2026-12-03T03:17:10+03:00",
  "matches": [
-  {
-   "id": "se499471",
-   "sport": "volleyball",
-   "league": "CEV Kadinlar Şampiyonlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "ASPTT Mulhouse",
-   "away": "Vakifbank",
-   "start": "2026-12-01T21:00:00+03:00",
-   "channels": [
-    {
-     "name": "TRT Spor Yildiz",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "87"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "242"
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      },
-      {
-       "name": "Tivibu",
-       "no": "85"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "71"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
   {
    "id": "se499946",
    "sport": "volleyball",
@@ -343,6 +299,27 @@
       {
        "name": "Digiturk",
        "no": "81"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
+    },
+    {
+     "name": "beIN Sports Haber",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "85"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "223"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
       },
       {
        "name": "Web",
@@ -828,6 +805,30 @@
    "status": "scheduled"
   },
   {
+   "id": "se500307",
+   "sport": "basketball",
+   "league": "Uluslararası Iscar Turnuvasi",
+   "national": true,
+   "women": false,
+   "home": "Türkiye",
+   "away": "Castilla-Leon",
+   "start": "2026-12-05T22:15:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se493823",
    "sport": "basketball",
    "league": "Basketbol Süper Ligi",
@@ -960,34 +961,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se497865",
-   "sport": "volleyball",
-   "league": "TVF Sultanlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "Galatasaray Daikin",
-   "away": "Kuzeyboru",
-   "start": "2026-12-06T16:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se497161",
    "sport": "football",
    "league": "Trendyol Süper Lig",
@@ -1035,6 +1008,34 @@
       {
        "name": "Web",
        "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se497865",
+   "sport": "volleyball",
+   "league": "TVF Sultanlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Galatasaray Daikin",
+   "away": "Kuzeyboru",
+   "start": "2026-12-06T16:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -1244,6 +1245,30 @@
    "status": "scheduled"
   },
   {
+   "id": "se500308",
+   "sport": "basketball",
+   "league": "Uluslararası Iscar Turnuvasi",
+   "national": true,
+   "women": false,
+   "home": "İtalya",
+   "away": "Türkiye",
+   "start": "2026-12-06T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se497866",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
@@ -1287,6 +1312,27 @@
       {
        "name": "Digiturk",
        "no": "81"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
+    },
+    {
+     "name": "beIN Sports Haber",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "85"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "223"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
       },
       {
        "name": "Web",
