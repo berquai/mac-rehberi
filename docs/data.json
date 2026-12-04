@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:24:58+03:00",
+ "generated_at": "2026-12-04T16:35:46+03:00",
  "matches": [
   {
    "id": "se500000",
@@ -1464,25 +1464,49 @@
    "status": "scheduled"
   },
   {
-   "id": "se499558",
+   "id": "se499552",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Napoli",
-   "away": "Club Brugge",
+   "home": "AEK",
+   "away": "Galatasaray",
    "start": "2026-12-08T23:00:00+03:00",
    "channels": [
     {
-     "name": "tabii Spor",
+     "name": "TRT 1",
      "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "23"
+      },
+      {
+       "name": "D Smart",
+       "no": "26"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "22"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "22"
+      },
       {
        "name": "Web",
        "no": null
       },
       {
        "name": "Turkcell TV+",
-       "no": "75"
+       "no": "21"
+      },
+      {
+       "name": "Fil Box",
+       "no": "20"
       }
      ]
     }
@@ -1492,69 +1516,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se499557",
+   "id": "se499553",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Manchester Utd",
-   "away": "Leipzig",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se499556",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Bayern Münih",
-   "away": "Slavia Prag",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se499555",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Barcelona",
-   "away": "Manchester City",
+   "home": "Roma",
+   "away": "Sporting Lisbon",
    "start": "2026-12-08T23:00:00+03:00",
    "channels": [
     {
@@ -1604,13 +1572,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se499553",
+   "id": "se499555",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Roma",
-   "away": "Sporting Lisbon",
+   "home": "Barcelona",
+   "away": "Manchester City",
    "start": "2026-12-08T23:00:00+03:00",
    "channels": [
     {
@@ -1632,49 +1600,81 @@
    "status": "scheduled"
   },
   {
-   "id": "se499552",
+   "id": "se499556",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "AEK",
-   "away": "Galatasaray",
+   "home": "Bayern Münih",
+   "away": "Slavia Prag",
    "start": "2026-12-08T23:00:00+03:00",
    "channels": [
     {
-     "name": "TRT 1",
+     "name": "tabii Spor",
      "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "23"
-      },
-      {
-       "name": "D Smart",
-       "no": "26"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "22"
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      },
-      {
-       "name": "Tivibu",
-       "no": "22"
-      },
       {
        "name": "Web",
        "no": null
       },
       {
        "name": "Turkcell TV+",
-       "no": "21"
+       "no": "75"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499557",
+   "sport": "football",
+   "league": "UEFA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Manchester Utd",
+   "away": "Leipzig",
+   "start": "2026-12-08T23:00:00+03:00",
+   "channels": [
+    {
+     "name": "tabii Spor",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
       },
       {
-       "name": "Fil Box",
-       "no": "20"
+       "name": "Turkcell TV+",
+       "no": "75"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499558",
+   "sport": "football",
+   "league": "UEFA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "start": "2026-12-08T23:00:00+03:00",
+   "channels": [
+    {
+     "name": "tabii Spor",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "75"
       }
      ]
     }
@@ -1740,34 +1740,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se499559",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Real Betis",
-   "away": "Como",
-   "start": "2026-12-09T20:45:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se499560",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
@@ -1796,25 +1768,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se497876",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
+   "id": "se499559",
+   "sport": "football",
+   "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "JSF Nanterre",
-   "away": "Sabah Bakü",
-   "start": "2026-12-09T22:00:00+03:00",
+   "home": "Real Betis",
+   "away": "Como",
+   "start": "2026-12-09T20:45:00+03:00",
    "channels": [
     {
-     "name": "FIBA Şampiyonlar Ligi Youtube",
+     "name": "tabii Spor",
      "platforms": [
       {
        "name": "Web",
        "no": null
       },
       {
-       "name": "Youtube",
-       "no": "Şifresiz"
+       "name": "Turkcell TV+",
+       "no": "75"
       }
      ]
     }
@@ -1852,13 +1824,69 @@
    "status": "scheduled"
   },
   {
-   "id": "se499561",
+   "id": "se497876",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "JSF Nanterre",
+   "away": "Sabah BC",
+   "start": "2026-12-09T22:00:00+03:00",
+   "channels": [
+    {
+     "name": "FIBA Şampiyonlar Ligi Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500622",
+   "sport": "volleyball",
+   "league": "CEV Erkekler Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Verona",
+   "away": "Tours VB",
+   "start": "2026-12-09T22:30:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499567",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Arsenal",
-   "away": "Real Madrid",
+   "home": "Stuttgart",
+   "away": "Lille",
    "start": "2026-12-09T23:00:00+03:00",
    "channels": [
     {
@@ -1880,13 +1908,69 @@
    "status": "scheduled"
   },
   {
-   "id": "se499562",
+   "id": "se499566",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Borussia Dortmund",
-   "away": "Inter",
+   "home": "PSV",
+   "away": "Atletico Madrid",
+   "start": "2026-12-09T23:00:00+03:00",
+   "channels": [
+    {
+     "name": "tabii Spor",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "75"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499565",
+   "sport": "football",
+   "league": "UEFA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Liverpool",
+   "away": "Porto",
+   "start": "2026-12-09T23:00:00+03:00",
+   "channels": [
+    {
+     "name": "tabii Spor",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "75"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se499564",
+   "sport": "football",
+   "league": "UEFA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Lens",
+   "away": "Bodo Glimt",
    "start": "2026-12-09T23:00:00+03:00",
    "channels": [
     {
@@ -1960,13 +2044,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se499564",
+   "id": "se499562",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Lens",
-   "away": "Bodo Glimt",
+   "home": "Borussia Dortmund",
+   "away": "Inter",
    "start": "2026-12-09T23:00:00+03:00",
    "channels": [
     {
@@ -1988,69 +2072,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se499565",
+   "id": "se499561",
    "sport": "football",
    "league": "UEFA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Liverpool",
-   "away": "Porto",
-   "start": "2026-12-09T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se499566",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "PSV",
-   "away": "Atletico Madrid",
-   "start": "2026-12-09T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se499567",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Stuttgart",
-   "away": "Lille",
+   "home": "Arsenal",
+   "away": "Real Madrid",
    "start": "2026-12-09T23:00:00+03:00",
    "channels": [
     {
