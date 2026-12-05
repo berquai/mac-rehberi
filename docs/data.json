@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:31:56+03:00",
+ "generated_at": "2026-12-05T15:31:33+03:00",
  "matches": [
   {
    "id": "se497367",
@@ -151,8 +151,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "0"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se497369",
