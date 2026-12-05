@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:37:29+03:00",
+ "generated_at": "2026-12-05T06:31:56+03:00",
  "matches": [
   {
    "id": "se497367",
@@ -192,6 +192,43 @@
    "away": "İstanbul Gençlik",
    "start": "2026-12-05T14:00:00+03:00",
    "channels": [
+    {
+     "name": "FB TV",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "76"
+      },
+      {
+       "name": "D Smart",
+       "no": "83"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "139"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "80"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Fil Box",
+       "no": "76"
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "74"
+      }
+     ]
+    },
     {
      "name": "TBF TV Youtube",
      "platforms": [
