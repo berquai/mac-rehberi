@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:31:33+03:00",
+ "generated_at": "2026-12-05T23:49:29+03:00",
  "matches": [
   {
    "id": "se497367",
@@ -352,8 +352,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se497366",
@@ -608,8 +612,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se493822",
