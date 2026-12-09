@@ -1,532 +1,6 @@
 {
- "generated_at": "2026-12-09T10:03:11+03:00",
+ "generated_at": "2026-12-10T01:18:19+03:00",
  "matches": [
-  {
-   "id": "se499228",
-   "sport": "volleyball",
-   "league": "TVF Sultanlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "Fenerbahçe Medicana",
-   "away": "Göztepe",
-   "start": "2026-12-08T14:00:00+03:00",
-   "channels": [
-    {
-     "name": "TRT Spor Yildiz",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "87"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "242"
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      },
-      {
-       "name": "Tivibu",
-       "no": "85"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "71"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497870",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Slavia Prag",
-   "away": "Bilbao Basket",
-   "start": "2026-12-08T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501162",
-   "sport": "volleyball",
-   "league": "CEV Erkekler Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Galatasaray",
-   "away": "Panathinaikos",
-   "start": "2026-12-08T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "TRT Spor Yildiz",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "87"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "242"
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      },
-      {
-       "name": "Tivibu",
-       "no": "85"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "71"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497871",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Peristeri",
-   "away": "Murcia",
-   "start": "2026-12-08T20:30:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se499550",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Viking",
-   "away": "Feyenoord",
-   "start": "2026-12-08T20:45:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor 1",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "3",
-    "away": "2"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499551",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Villarreal",
-   "away": "Sabah Bakü",
-   "start": "2026-12-08T20:45:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    },
-    {
-     "name": "İçtimai TV",
-     "platforms": [
-      {
-       "name": "Azerspace",
-       "no": "46E"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "4",
-    "away": "2"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se497872",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Rasta Vechta",
-   "away": "Cholet Basket",
-   "start": "2026-12-08T21:00:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497873",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "BC Igokea",
-   "away": "Alba Berlin",
-   "start": "2026-12-08T22:00:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se500768",
-   "sport": "volleyball",
-   "league": "CEV Kadinlar Şampiyonlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "Lube Civitanova",
-   "away": "Trentino",
-   "start": "2026-12-08T22:30:00+03:00",
-   "channels": [
-    {
-     "name": "CEV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se499552",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "AEK",
-   "away": "Galatasaray",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "TRT 1",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "23"
-      },
-      {
-       "name": "D Smart",
-       "no": "26"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "22"
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      },
-      {
-       "name": "Tivibu",
-       "no": "22"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "21"
-      },
-      {
-       "name": "Fil Box",
-       "no": "20"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "3",
-    "away": "3"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499553",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Roma",
-   "away": "Sporting Lisbon",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor 3",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "0",
-    "away": "0"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499554",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Aston Villa",
-   "away": "PSG",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor 1",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "1",
-    "away": "1"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499555",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Barcelona",
-   "away": "Manchester City",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
-      }
-     ]
-    },
-    {
-     "name": "İçtimai TV",
-     "platforms": [
-      {
-       "name": "Azerspace",
-       "no": "46E"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "2",
-    "away": "1"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499556",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Bayern Münih",
-   "away": "Slavia Prag",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor 2",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "3",
-    "away": "5"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499557",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Manchester Utd",
-   "away": "Leipzig",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor 4",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "1",
-    "away": "1"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se499558",
-   "sport": "football",
-   "league": "UEFA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Napoli",
-   "away": "Club Brugge",
-   "start": "2026-12-08T23:00:00+03:00",
-   "channels": [
-    {
-     "name": "tabii Spor 5",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "2",
-    "away": "1"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
   {
    "id": "se501163",
    "sport": "volleyball",
@@ -624,8 +98,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "0",
+    "away": "0"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499560",
@@ -652,8 +130,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "0",
+    "away": "3"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se497876",
@@ -769,8 +251,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "4"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499562",
@@ -793,8 +279,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499563",
@@ -845,8 +335,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "2"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499564",
@@ -869,8 +363,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "4",
+    "away": "0"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499565",
@@ -893,8 +391,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "1",
+    "away": "2"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499566",
@@ -917,8 +419,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "4"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499567",
@@ -941,8 +447,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se493827",
@@ -1331,25 +841,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se497377",
-   "sport": "volleyball",
-   "league": "TVF Efeler Ligi",
+   "id": "se497167",
+   "sport": "football",
+   "league": "Trendyol Süper Lig",
    "national": false,
    "women": false,
-   "home": "Galatasaray",
-   "away": "İstanbul BB",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
    "start": "2026-12-12T16:00:00+03:00",
    "channels": [
     {
-     "name": "TVF Voleybol TV Youtube",
+     "name": "Bein Sports 1",
      "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "77"
+      },
       {
        "name": "Web",
        "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -1387,25 +897,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se497167",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
+   "id": "se497377",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
    "national": false,
    "women": false,
-   "home": "Alanyaspor",
-   "away": "Samsunspor",
+   "home": "Galatasaray",
+   "away": "İstanbul BB",
    "start": "2026-12-12T16:00:00+03:00",
    "channels": [
     {
-     "name": "Bein Sports 1",
+     "name": "TVF Voleybol TV Youtube",
      "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
       {
        "name": "Web",
        "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -1459,34 +969,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se498459",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Emlak Konut",
-   "away": "Turgutlu Bld.",
-   "start": "2026-12-12T18:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se493830",
    "sport": "basketball",
    "league": "Basketbol Süper Ligi",
@@ -1506,6 +988,34 @@
       {
        "name": "Web",
        "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se498459",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Emlak Konut",
+   "away": "Turgutlu Bld.",
+   "start": "2026-12-12T18:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -1811,6 +1321,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se497374",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
+   "national": false,
+   "women": false,
+   "home": "Halkbank",
+   "away": "Gaziantep Gençlik",
+   "start": "2026-12-13T16:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se498740",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
@@ -1930,34 +1468,6 @@
       {
        "name": "Web",
        "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497374",
-   "sport": "volleyball",
-   "league": "TVF Efeler Ligi",
-   "national": false,
-   "women": false,
-   "home": "Halkbank",
-   "away": "Gaziantep Gençlik",
-   "start": "2026-12-13T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -2222,6 +1732,138 @@
       {
        "name": "Şifresiz",
        "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500003",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Vakifbank",
+   "away": "UNI Opole",
+   "start": "2026-12-17T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor Yildiz",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "242"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "71"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500004",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Eczacibasi",
+   "away": "Scandicci",
+   "start": "2026-12-17T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor Yildiz",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "242"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "71"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500005",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Vero Volley Monza",
+   "away": "Fenerbahçe Medicana",
+   "start": "2026-12-17T22:30:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor Yildiz",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "242"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "71"
       }
      ]
     }
