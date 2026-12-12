@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:18:38+03:00",
+ "generated_at": "2026-12-12T14:26:20+03:00",
  "matches": [
   {
    "id": "se493827",
@@ -184,8 +184,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "0",
+    "away": "1"
+   },
+   "status": "live",
+   "detail": "HT"
   },
   {
    "id": "se497375",
@@ -1220,13 +1224,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se497882",
+   "id": "se497883",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Pardubice",
-   "away": "Juventus Utena",
+   "home": "Falco Szombathely",
+   "away": "Antwerp Giants",
    "start": "2026-12-16T20:00:00+03:00",
    "channels": [
     {
@@ -1244,13 +1248,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se497883",
+   "id": "se497882",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Falco Szombathely",
-   "away": "Antwerp Giants",
+   "home": "Pardubice",
+   "away": "Juventus Utena",
    "start": "2026-12-16T20:00:00+03:00",
    "channels": [
     {
