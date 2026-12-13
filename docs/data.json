@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:13:08+03:00",
+ "generated_at": "2026-12-13T21:20:14+03:00",
  "matches": [
   {
    "id": "se493828",
@@ -687,8 +687,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se498731",
@@ -771,8 +775,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "0"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se497171",
@@ -799,8 +807,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se497374",
@@ -955,8 +967,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "3",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se497173",
@@ -2139,25 +2155,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se501207",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
+   "id": "se497180",
+   "sport": "football",
+   "league": "Trendyol Süper Lig",
    "national": false,
-   "women": true,
-   "home": "Kayseri Basket",
-   "away": "Beşiktaş",
+   "women": false,
+   "home": "Samsunspor",
+   "away": "Gaziantep FK",
    "start": "2026-12-20T16:00:00+03:00",
    "channels": [
     {
-     "name": "TBF TV Youtube",
+     "name": "Bein Sports 1",
      "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "77"
+      },
       {
        "name": "Web",
        "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -2167,13 +2183,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se499499",
+   "id": "se499497",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
    "national": false,
    "women": true,
-   "home": "Göztepe",
-   "away": "İlbank",
+   "home": "Zeren Spor",
+   "away": "Aras Kargo",
    "start": "2026-12-20T16:00:00+03:00",
    "channels": [
     {
@@ -2223,13 +2239,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se499497",
+   "id": "se499499",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
    "national": false,
    "women": true,
-   "home": "Zeren Spor",
-   "away": "Aras Kargo",
+   "home": "Göztepe",
+   "away": "İlbank",
    "start": "2026-12-20T16:00:00+03:00",
    "channels": [
     {
@@ -2251,25 +2267,25 @@
    "status": "scheduled"
   },
   {
-   "id": "se497180",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
+   "id": "se501207",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
    "national": false,
-   "women": false,
-   "home": "Samsunspor",
-   "away": "Gaziantep FK",
+   "women": true,
+   "home": "Kayseri Basket",
+   "away": "Beşiktaş",
    "start": "2026-12-20T16:00:00+03:00",
    "channels": [
     {
-     "name": "Bein Sports 1",
+     "name": "TBF TV Youtube",
      "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
       {
        "name": "Web",
        "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -2335,6 +2351,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se497181",
+   "sport": "football",
+   "league": "Trendyol Süper Lig",
+   "national": false,
+   "women": false,
+   "home": "Beşiktaş",
+   "away": "Ç.Rizespor",
+   "start": "2026-12-20T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "Bein Sports 1",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "77"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se499501",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
@@ -2370,34 +2414,6 @@
       {
        "name": "Turkcell TV+",
        "no": "71"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497181",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
-   "national": false,
-   "women": false,
-   "home": "Beşiktaş",
-   "away": "Ç.Rizespor",
-   "start": "2026-12-20T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "Bein Sports 1",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
-      {
-       "name": "Web",
-       "no": null
       }
      ]
     }
