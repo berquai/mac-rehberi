@@ -1,38 +1,6 @@
 {
- "generated_at": "2026-12-15T08:34:18+03:00",
+ "generated_at": "2026-12-16T04:29:28+03:00",
  "matches": [
-  {
-   "id": "se497173",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
-   "national": false,
-   "women": false,
-   "home": "Gaziantep FK",
-   "away": "Beşiktaş",
-   "start": "2026-12-14T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Bein Sports 1",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "1",
-    "away": "3"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
   {
    "id": "se500002",
    "sport": "volleyball",
@@ -261,6 +229,34 @@
       {
        "name": "Şifresiz",
        "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501998",
+   "sport": "volleyball",
+   "league": "CEV Kadinlar Şampiyonlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "IG Novara",
+   "away": "Dresdner",
+   "start": "2026-12-16T22:30:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -1986,6 +1982,242 @@
    "home": "Bilbao Basket",
    "away": "BC Igokea",
    "start": "2026-12-22T22:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500319",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
+   "national": false,
+   "women": false,
+   "home": "Sultanbeyli Bld.",
+   "away": "Ziraat Bankkart",
+   "start": "2026-12-23T16:00:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor Yildiz",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "242"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "71"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501116",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Legia Varşova",
+   "away": "Strasbourg",
+   "start": "2026-12-23T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501115",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Galatasaray MCT Technic",
+   "away": "BC Cibona",
+   "start": "2026-12-23T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501117",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Bnei Herzliya",
+   "away": "Joventut Badalona",
+   "start": "2026-12-23T20:30:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501118",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Porto",
+   "away": "Telekom Bonn",
+   "start": "2026-12-23T20:30:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501119",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Cholet Basket",
+   "away": "Hapoel Holon",
+   "start": "2026-12-23T22:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501120",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Rasta Vechta",
+   "away": "Subotica",
+   "start": "2026-12-23T22:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501121",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Pardubice",
+   "away": "Reggiana",
+   "start": "2026-12-23T22:30:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501122",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Unicaja Malaga",
+   "away": "Juventus Utena",
+   "start": "2026-12-23T22:30:00+03:00",
    "channels": [
     {
      "name": "Yayın Yok",
