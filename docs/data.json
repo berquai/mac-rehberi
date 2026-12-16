@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:29:28+03:00",
+ "generated_at": "2026-12-16T15:50:34+03:00",
  "matches": [
   {
    "id": "se500002",
@@ -451,6 +451,27 @@
        "no": null
       }
      ]
+    },
+    {
+     "name": "beIN Sports Haber",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "85"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "223"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
     }
    ],
    "note": "",
@@ -529,6 +550,27 @@
       {
        "name": "Digiturk",
        "no": "81"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
+    },
+    {
+     "name": "beIN Sports Haber",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "85"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "223"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
       },
       {
        "name": "Web",
@@ -858,6 +900,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se497384",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
+   "national": false,
+   "women": false,
+   "home": "TFL Altekma",
+   "away": "İstanbul Gençlik",
+   "start": "2026-12-19T18:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se497178",
    "sport": "football",
    "league": "Trendyol Süper Lig",
@@ -921,34 +991,6 @@
       {
        "name": "Turkcell TV+",
        "no": "71"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497384",
-   "sport": "volleyball",
-   "league": "TVF Efeler Ligi",
-   "national": false,
-   "women": false,
-   "home": "TFL Altekma",
-   "away": "İstanbul Gençlik",
-   "start": "2026-12-19T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
