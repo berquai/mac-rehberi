@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:46:59+03:00",
+ "generated_at": "2026-12-17T18:43:53+03:00",
  "matches": [
   {
    "id": "se497882",
@@ -1600,34 +1600,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se500316",
-   "sport": "volleyball",
-   "league": "TVF Efeler Ligi",
-   "national": false,
-   "women": false,
-   "home": "Sungurlu Bld.",
-   "away": "Gaziantep Gençlik",
-   "start": "2026-12-22T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se500314",
    "sport": "volleyball",
    "league": "TVF Efeler Ligi",
@@ -1663,6 +1635,34 @@
    "women": false,
    "home": "Onikişubat Belediyespor",
    "away": "Alanya Bld.",
+   "start": "2026-12-22T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500316",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
+   "national": false,
+   "women": false,
+   "home": "Sungurlu Bld.",
+   "away": "Gaziantep Gençlik",
    "start": "2026-12-22T19:00:00+03:00",
    "channels": [
     {
@@ -1756,13 +1756,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501110",
+   "id": "se501109",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Varese",
-   "away": "Murcia",
+   "home": "Bamberg",
+   "away": "Peristeri",
    "start": "2026-12-22T20:30:00+03:00",
    "channels": [
     {
@@ -1780,13 +1780,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501109",
+   "id": "se501110",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Bamberg",
-   "away": "Peristeri",
+   "home": "Varese",
+   "away": "Murcia",
    "start": "2026-12-22T20:30:00+03:00",
    "channels": [
     {
@@ -2040,13 +2040,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501119",
+   "id": "se501120",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Cholet Basket",
-   "away": "Hapoel Holon",
+   "home": "Rasta Vechta",
+   "away": "Subotica",
    "start": "2026-12-23T22:00:00+03:00",
    "channels": [
     {
@@ -2064,13 +2064,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501120",
+   "id": "se501119",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Rasta Vechta",
-   "away": "Subotica",
+   "home": "Cholet Basket",
+   "away": "Hapoel Holon",
    "start": "2026-12-23T22:00:00+03:00",
    "channels": [
     {
