@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:43:53+03:00",
+ "generated_at": "2026-12-17T23:28:00+03:00",
  "matches": [
   {
    "id": "se497882",
@@ -1600,6 +1600,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se500316",
+   "sport": "volleyball",
+   "league": "TVF Efeler Ligi",
+   "national": false,
+   "women": false,
+   "home": "Sungurlu Bld.",
+   "away": "Gaziantep Gençlik",
+   "start": "2026-12-22T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se500314",
    "sport": "volleyball",
    "league": "TVF Efeler Ligi",
@@ -1656,25 +1684,21 @@
    "status": "scheduled"
   },
   {
-   "id": "se500316",
-   "sport": "volleyball",
-   "league": "TVF Efeler Ligi",
+   "id": "se501108",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Sungurlu Bld.",
-   "away": "Gaziantep Gençlik",
-   "start": "2026-12-22T19:00:00+03:00",
+   "home": "Sabah BC",
+   "away": "Lietuvos Rytas",
+   "start": "2026-12-22T20:00:00+03:00",
    "channels": [
     {
-     "name": "TVF Voleybol TV Youtube",
+     "name": "Yayın Yok",
      "platforms": [
       {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
+       "name": "Şifresiz",
+       "no": "Yok"
       }
      ]
     }
@@ -1723,30 +1747,6 @@
       {
        "name": "Turkcell TV+",
        "no": "70"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501108",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Sabah BC",
-   "away": "Lietuvos Rytas",
-   "start": "2026-12-22T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
       }
      ]
     }
