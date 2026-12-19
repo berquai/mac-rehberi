@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:02:48+03:00",
+ "generated_at": "2026-12-19T03:18:48+03:00",
  "matches": [
   {
    "id": "se501203",
@@ -202,15 +202,11 @@
    "start": "2026-12-19T13:00:00+03:00",
    "channels": [
     {
-     "name": "tabii Spor",
+     "name": "tabii Spor 6",
      "platforms": [
       {
        "name": "Web",
        "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "75"
       }
      ]
     }
@@ -574,15 +570,19 @@
    "start": "2026-12-19T19:00:00+03:00",
    "channels": [
     {
-     "name": "TRT Spor Yildiz",
+     "name": "FB TV",
      "platforms": [
       {
        "name": "Digiturk",
-       "no": "87"
+       "no": "76"
+      },
+      {
+       "name": "D Smart",
+       "no": "83"
       },
       {
        "name": "Kablo TV",
-       "no": "242"
+       "no": "139"
       },
       {
        "name": "Şifresiz",
@@ -590,15 +590,19 @@
       },
       {
        "name": "Tivibu",
-       "no": "85"
+       "no": "80"
       },
       {
        "name": "Web",
        "no": null
       },
       {
+       "name": "Fil Box",
+       "no": "76"
+      },
+      {
        "name": "Turkcell TV+",
-       "no": "71"
+       "no": "74"
       }
      ]
     }
