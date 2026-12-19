@@ -1,147 +1,6 @@
 {
- "generated_at": "2026-12-19T23:11:40+03:00",
+ "generated_at": "2026-12-20T02:24:01+03:00",
  "matches": [
-  {
-   "id": "se501203",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Nesibe Aydın",
-   "away": "Turgutlu Bld.",
-   "start": "2026-12-18T14:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se493835",
-   "sport": "basketball",
-   "league": "Basketbol Süper Ligi",
-   "national": false,
-   "women": false,
-   "home": "Trabzonspor",
-   "away": "Galatasaray MCT Technic",
-   "start": "2026-12-18T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "Bein Sports 5",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "81"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    },
-    {
-     "name": "beIN Sports Haber",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "85"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "223"
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se497174",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
-   "national": false,
-   "women": false,
-   "home": "Kasımpaşa",
-   "away": "Fenerbahçe",
-   "start": "2026-12-18T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Bein Sports 1",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "0",
-    "away": "0"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
-  {
-   "id": "se497175",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
-   "national": false,
-   "women": false,
-   "home": "Amedspor",
-   "away": "Göztepe",
-   "start": "2026-12-18T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Bein Sports 2",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "78"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "3",
-    "away": "0"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
   {
    "id": "se493836",
    "sport": "basketball",
@@ -2268,6 +2127,62 @@
    "home": "Çayırova Bld.",
    "away": "Anadolu Efes",
    "start": "2026-12-26T20:30:00+03:00",
+   "channels": [
+    {
+     "name": "Bein Sports 5",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "81"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500899",
+   "sport": "basketball",
+   "league": "Basketbol Süper Ligi",
+   "national": false,
+   "women": false,
+   "home": "Karşıyaka",
+   "away": "Tofaş",
+   "start": "2026-12-27T15:30:00+03:00",
+   "channels": [
+    {
+     "name": "Bein Sports 5",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "81"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se500900",
+   "sport": "basketball",
+   "league": "Basketbol Süper Ligi",
+   "national": false,
+   "women": false,
+   "home": "Bandırma Bordo",
+   "away": "Esenler Erokspor",
+   "start": "2026-12-27T18:00:00+03:00",
    "channels": [
     {
      "name": "Bein Sports 5",
