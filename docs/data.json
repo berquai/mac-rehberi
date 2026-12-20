@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:41:00+03:00",
+ "generated_at": "2026-12-20T18:11:16+03:00",
  "matches": [
   {
    "id": "se493836",
@@ -607,8 +607,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "2",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se501206",
@@ -711,8 +715,12 @@
     }
    ],
    "note": "",
-   "score": null,
-   "status": "scheduled"
+   "score": {
+    "home": "1",
+    "away": "1"
+   },
+   "status": "finished",
+   "detail": "FT"
   },
   {
    "id": "se499497",
@@ -1230,7 +1238,7 @@
    "women": false,
    "home": "Sungurlu Bld.",
    "away": "Gaziantep Gençlik",
-   "start": "2026-12-22T19:00:00+03:00",
+   "start": "2026-12-22T17:30:00+03:00",
    "channels": [
     {
      "name": "TVF Voleybol TV Youtube",
@@ -1475,13 +1483,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501113",
+   "id": "se501114",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Alba Berlin",
-   "away": "Slavia Prag",
+   "home": "Bilbao Basket",
+   "away": "BC Igokea",
    "start": "2026-12-22T22:00:00+03:00",
    "channels": [
     {
@@ -1499,13 +1507,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501114",
+   "id": "se501113",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Bilbao Basket",
-   "away": "BC Igokea",
+   "home": "Alba Berlin",
+   "away": "Slavia Prag",
    "start": "2026-12-22T22:00:00+03:00",
    "channels": [
     {
