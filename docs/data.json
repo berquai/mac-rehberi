@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:57:26+03:00",
+ "generated_at": "2026-12-21T11:43:28+03:00",
  "matches": [
   {
    "id": "se493839",
@@ -838,30 +838,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se501108",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Sabah BC",
-   "away": "Lietuvos Rytas",
-   "start": "2026-12-22T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se501107",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
@@ -897,6 +873,30 @@
       {
        "name": "Turkcell TV+",
        "no": "71"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501108",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Sabah BC",
+   "away": "Lietuvos Rytas",
+   "start": "2026-12-22T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
       }
      ]
     }
@@ -1002,13 +1002,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501114",
+   "id": "se501113",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Bilbao Basket",
-   "away": "BC Igokea",
+   "home": "Alba Berlin",
+   "away": "Slavia Prag",
    "start": "2026-12-22T22:00:00+03:00",
    "channels": [
     {
@@ -1026,13 +1026,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501113",
+   "id": "se501114",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Alba Berlin",
-   "away": "Slavia Prag",
+   "home": "Bilbao Basket",
+   "away": "BC Igokea",
    "start": "2026-12-22T22:00:00+03:00",
    "channels": [
     {
