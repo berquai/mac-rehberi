@@ -1,38 +1,6 @@
 {
- "generated_at": "2026-12-22T18:45:22+03:00",
+ "generated_at": "2026-12-23T00:22:46+03:00",
  "matches": [
-  {
-   "id": "se497182",
-   "sport": "football",
-   "league": "Trendyol Süper Lig",
-   "national": false,
-   "women": false,
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "start": "2026-12-21T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Bein Sports 1",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "77"
-      },
-      {
-       "name": "Web",
-       "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": {
-    "home": "0",
-    "away": "1"
-   },
-   "status": "finished",
-   "detail": "FT"
-  },
   {
    "id": "se500317",
    "sport": "volleyball",
@@ -586,30 +554,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se501116",
-   "sport": "basketball",
-   "league": "FIBA Şampiyonlar Ligi",
-   "national": false,
-   "women": false,
-   "home": "Legia Varşova",
-   "away": "Strasbourg",
-   "start": "2026-12-23T20:00:00+03:00",
-   "channels": [
-    {
-     "name": "Yayın Yok",
-     "platforms": [
-      {
-       "name": "Şifresiz",
-       "no": "Yok"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se501115",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
@@ -649,6 +593,30 @@
       {
        "name": "Turkcell TV+",
        "no": "70"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501116",
+   "sport": "basketball",
+   "league": "FIBA Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Legia Varşova",
+   "away": "Strasbourg",
+   "start": "2026-12-23T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "Yayın Yok",
+     "platforms": [
+      {
+       "name": "Şifresiz",
+       "no": "Yok"
       }
      ]
     }
@@ -706,13 +674,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501120",
+   "id": "se501119",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Rasta Vechta",
-   "away": "Subotica",
+   "home": "Cholet Basket",
+   "away": "Hapoel Holon",
    "start": "2026-12-23T22:00:00+03:00",
    "channels": [
     {
@@ -730,13 +698,13 @@
    "status": "scheduled"
   },
   {
-   "id": "se501119",
+   "id": "se501120",
    "sport": "basketball",
    "league": "FIBA Şampiyonlar Ligi",
    "national": false,
    "women": false,
-   "home": "Cholet Basket",
-   "away": "Hapoel Holon",
+   "home": "Rasta Vechta",
+   "away": "Subotica",
    "start": "2026-12-23T22:00:00+03:00",
    "channels": [
     {
@@ -1307,6 +1275,186 @@
       {
        "name": "Web",
        "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501319",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "OGM Orman",
+   "away": "ÇBK Mersin",
+   "start": "2026-12-30T14:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501320",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Turgutlu Bld.",
+   "away": "Kayseri Basket",
+   "start": "2026-12-30T15:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501321",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Botaş",
+   "away": "Emlak Konut",
+   "start": "2026-12-30T17:00:00+03:00",
+   "channels": [
+    {
+     "name": "HT Spor",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "75"
+      },
+      {
+       "name": "D Smart",
+       "no": "79"
+      },
+      {
+       "name": "Tivibu",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "227"
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "73"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501322",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Galatasaray",
+   "away": "İstanbul Gençlik",
+   "start": "2026-12-30T18:30:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501323",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Fenerbahçe Tarfin",
+   "away": "Nesibe Aydın",
+   "start": "2026-12-30T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "HT Spor",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "75"
+      },
+      {
+       "name": "D Smart",
+       "no": "79"
+      },
+      {
+       "name": "Tivibu",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "227"
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "73"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
       }
      ]
     }
