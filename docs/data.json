@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:56:36+03:00",
+ "generated_at": "2026-12-28T21:52:41+03:00",
  "matches": [
   {
    "id": "se500899",
@@ -287,6 +287,27 @@
        "no": null
       }
      ]
+    },
+    {
+     "name": "beIN Sports Haber",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "85"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "223"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Web",
+       "no": null
+      }
+     ]
     }
    ],
    "note": "",
@@ -371,52 +392,25 @@
        "no": null
       }
      ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501617",
-   "sport": "volleyball",
-   "league": "TVF Sultanlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "Vakifbank",
-   "away": "Göztepe",
-   "start": "2027-01-02T14:00:00+03:00",
-   "channels": [
+    },
     {
-     "name": "TRT Spor",
+     "name": "beIN Sports Haber",
      "platforms": [
       {
        "name": "Digiturk",
-       "no": "56"
-      },
-      {
-       "name": "D Smart",
-       "no": "86"
+       "no": "85"
       },
       {
        "name": "Kablo TV",
-       "no": "133"
+       "no": "223"
       },
       {
        "name": "Şifresiz",
        "no": "4A"
       },
       {
-       "name": "Tivibu",
-       "no": "85"
-      },
-      {
        "name": "Web",
        "no": null
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "70"
       }
      ]
     }
@@ -465,6 +459,54 @@
       {
        "name": "Şifresiz",
        "no": "4A"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501617",
+   "sport": "volleyball",
+   "league": "TVF Sultanlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Vakifbank",
+   "away": "Göztepe",
+   "start": "2027-01-02T14:00:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "56"
+      },
+      {
+       "name": "D Smart",
+       "no": "86"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "133"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "70"
       }
      ]
     }
