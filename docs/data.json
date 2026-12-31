@@ -1,186 +1,6 @@
 {
- "generated_at": "2026-12-31T19:16:35+03:00",
+ "generated_at": "2027-01-01T01:06:00+03:00",
  "matches": [
-  {
-   "id": "se501319",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "OGM Orman",
-   "away": "ÇBK Mersin",
-   "start": "2026-12-30T14:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501320",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Turgutlu Bld.",
-   "away": "Kayseri Basket",
-   "start": "2026-12-30T15:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501321",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Botaş",
-   "away": "Emlak Konut",
-   "start": "2026-12-30T17:00:00+03:00",
-   "channels": [
-    {
-     "name": "HT Spor",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "75"
-      },
-      {
-       "name": "D Smart",
-       "no": "79"
-      },
-      {
-       "name": "Tivibu",
-       "no": "87"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "227"
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "73"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501322",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Galatasaray ÇF",
-   "away": "İstanbul Gençlik",
-   "start": "2026-12-30T18:30:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501323",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Fenerbahçe Tarfin",
-   "away": "Nesibe Aydın",
-   "start": "2026-12-30T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "HT Spor",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "75"
-      },
-      {
-       "name": "D Smart",
-       "no": "79"
-      },
-      {
-       "name": "Tivibu",
-       "no": "87"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "227"
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "73"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
   {
    "id": "se501701",
    "sport": "basketball",
@@ -336,54 +156,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se501712",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Nesibe Aydın",
-   "away": "Botaş",
-   "start": "2027-01-02T14:00:00+03:00",
-   "channels": [
-    {
-     "name": "HT Spor",
-     "platforms": [
-      {
-       "name": "Digiturk",
-       "no": "75"
-      },
-      {
-       "name": "D Smart",
-       "no": "79"
-      },
-      {
-       "name": "Tivibu",
-       "no": "87"
-      },
-      {
-       "name": "Kablo TV",
-       "no": "227"
-      },
-      {
-       "name": "Turkcell TV+",
-       "no": "73"
-      },
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Şifresiz",
-       "no": "4A"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se501617",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
@@ -423,6 +195,54 @@
       {
        "name": "Turkcell TV+",
        "no": "70"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501712",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Nesibe Aydın",
+   "away": "Botaş",
+   "start": "2027-01-02T14:00:00+03:00",
+   "channels": [
+    {
+     "name": "HT Spor",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "75"
+      },
+      {
+       "name": "D Smart",
+       "no": "79"
+      },
+      {
+       "name": "Tivibu",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "227"
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "73"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
       }
      ]
     }
@@ -516,6 +336,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se501627",
+   "sport": "volleyball",
+   "league": "TVF Sultanlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "İlbank",
+   "away": "Zeren Spor",
+   "start": "2027-01-02T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "TVF Voleybol TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se501628",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
@@ -551,34 +399,6 @@
       {
        "name": "Turkcell TV+",
        "no": "71"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501627",
-   "sport": "volleyball",
-   "league": "TVF Sultanlar Ligi",
-   "national": false,
-   "women": true,
-   "home": "İlbank",
-   "away": "Zeren Spor",
-   "start": "2027-01-02T19:00:00+03:00",
-   "channels": [
-    {
-     "name": "TVF Voleybol TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -644,6 +464,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se501757",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Emlak Konut",
+   "away": "OGM Orman",
+   "start": "2027-01-03T14:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se501758",
    "sport": "basketball",
    "league": "Kadinlar Basketbol Süper Ligi",
@@ -692,34 +540,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se501757",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Emlak Konut",
-   "away": "OGM Orman",
-   "start": "2027-01-03T14:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se501754",
    "sport": "basketball",
    "league": "Basketbol Süper Ligi",
@@ -739,34 +559,6 @@
       {
        "name": "Web",
        "no": null
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501759",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Kayseri Basket",
-   "away": "Fenerbahçe Tarfin",
-   "start": "2027-01-03T16:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -815,6 +607,34 @@
       {
        "name": "Turkcell TV+",
        "no": "70"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501759",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Kayseri Basket",
+   "away": "Fenerbahçe Tarfin",
+   "start": "2027-01-03T16:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -1063,6 +883,50 @@
       {
        "name": "Youtube",
        "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se502380",
+   "sport": "volleyball",
+   "league": "TVF Sultanlar Ligi",
+   "national": false,
+   "women": true,
+   "home": "Beşiktaş",
+   "away": "Manisa BB",
+   "start": "2027-01-08T19:00:00+03:00",
+   "channels": [
+    {
+     "name": "TRT Spor Yildiz",
+     "platforms": [
+      {
+       "name": "Digiturk",
+       "no": "87"
+      },
+      {
+       "name": "Kablo TV",
+       "no": "242"
+      },
+      {
+       "name": "Şifresiz",
+       "no": "4A"
+      },
+      {
+       "name": "Tivibu",
+       "no": "85"
+      },
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Turkcell TV+",
+       "no": "71"
       }
      ]
     }
