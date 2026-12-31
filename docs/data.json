@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:51:50+03:00",
+ "generated_at": "2026-12-31T19:16:35+03:00",
  "matches": [
   {
    "id": "se501319",
@@ -644,34 +644,6 @@
    "status": "scheduled"
   },
   {
-   "id": "se501757",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Emlak Konut",
-   "away": "OGM Orman",
-   "start": "2027-01-03T14:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
    "id": "se501758",
    "sport": "basketball",
    "league": "Kadinlar Basketbol Süper Ligi",
@@ -720,6 +692,34 @@
    "status": "scheduled"
   },
   {
+   "id": "se501757",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Emlak Konut",
+   "away": "OGM Orman",
+   "start": "2027-01-03T14:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se501754",
    "sport": "basketball",
    "league": "Basketbol Süper Ligi",
@@ -739,6 +739,34 @@
       {
        "name": "Web",
        "no": null
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se501759",
+   "sport": "basketball",
+   "league": "Kadinlar Basketbol Süper Ligi",
+   "national": false,
+   "women": true,
+   "home": "Kayseri Basket",
+   "away": "Fenerbahçe Tarfin",
+   "start": "2027-01-03T16:00:00+03:00",
+   "channels": [
+    {
+     "name": "TBF TV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
@@ -787,34 +815,6 @@
       {
        "name": "Turkcell TV+",
        "no": "70"
-      }
-     ]
-    }
-   ],
-   "note": "",
-   "score": null,
-   "status": "scheduled"
-  },
-  {
-   "id": "se501759",
-   "sport": "basketball",
-   "league": "Kadinlar Basketbol Süper Ligi",
-   "national": false,
-   "women": true,
-   "home": "Kayseri Basket",
-   "away": "Fenerbahçe Tarfin",
-   "start": "2027-01-03T16:00:00+03:00",
-   "channels": [
-    {
-     "name": "TBF TV Youtube",
-     "platforms": [
-      {
-       "name": "Web",
-       "no": null
-      },
-      {
-       "name": "Youtube",
-       "no": "Şifresiz"
       }
      ]
     }
@@ -940,6 +940,62 @@
    "status": "scheduled"
   },
   {
+   "id": "se504113",
+   "sport": "volleyball",
+   "league": "CEV Erkekler Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Dinamo Bükreş",
+   "away": "Ziraat Bankkart",
+   "start": "2027-01-05T20:00:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se504114",
+   "sport": "volleyball",
+   "league": "CEV Erkekler Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Montpellier",
+   "away": "Perugia",
+   "start": "2027-01-05T23:00:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
    "id": "se502076",
    "sport": "volleyball",
    "league": "TVF Sultanlar Ligi",
@@ -979,6 +1035,34 @@
       {
        "name": "Turkcell TV+",
        "no": "70"
+      }
+     ]
+    }
+   ],
+   "note": "",
+   "score": null,
+   "status": "scheduled"
+  },
+  {
+   "id": "se504115",
+   "sport": "volleyball",
+   "league": "CEV Erkekler Şampiyonlar Ligi",
+   "national": false,
+   "women": false,
+   "home": "Ljubljana",
+   "away": "Galatasaray Madeş",
+   "start": "2027-01-07T22:15:00+03:00",
+   "channels": [
+    {
+     "name": "CEV Youtube",
+     "platforms": [
+      {
+       "name": "Web",
+       "no": null
+      },
+      {
+       "name": "Youtube",
+       "no": "Şifresiz"
       }
      ]
     }
